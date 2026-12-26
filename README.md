@@ -1,6 +1,19 @@
+<img src=".github/readme-banner.svg" width="100%" alt="DSA Labs · Java, Arrays, Algorithms">
+
 # Data structures and algorithms
 
 Ten lab folders and two assignments from my DSA coursework. The Java exercises are grouped by lab, so you can run a single example without building the full collection.
+
+## Trace the array exercise
+
+The first two rows in `NoDuplicate.java` contain the same five values in opposite orders. After scanning both, the output still starts with `1 2 3 4 5`.
+
+```mermaid
+flowchart LR
+A[Read next value] --> B{Already stored?}
+B -->|Yes| C[Skip]
+B -->|No| D[Append to result]
+```
 
 ## Run your first exercise
 
